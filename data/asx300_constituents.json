@@ -1,10 +1,10 @@
 {
   "index": "S&P/ASX 300",
-  "as_of": "2026-10-08",
-  "fetched_at_utc": "2026-10-08T01:04:09Z",
+  "as_of": "2026-12-25",
+  "fetched_at_utc": "2026-12-25T08:02:10Z",
   "source": "https://www.tradingview.com/symbols/ASX-XKO/components/",
   "note": "指数全部成分股，按代码字母顺序排列；每季度（3/6/9/12 月调整生效后）更新一次",
-  "count": 299,
+  "count": 297,
   "constituents": [
     {
       "code": "360",
@@ -131,6 +131,10 @@
       "name": "AUB Group Limited"
     },
     {
+      "code": "AXQ",
+      "name": "Aura Consolidated Group, Inc. Chess Depository Interests Resr 1 shs"
+    },
+    {
       "code": "AYA",
       "name": "Artrya Limited"
     },
@@ -157,6 +161,10 @@
     {
       "code": "BHP",
       "name": "BHP Group Ltd"
+    },
+    {
+      "code": "BJY",
+      "name": "Barrenjoey Group Limited"
     },
     {
       "code": "BMN",
@@ -647,10 +655,6 @@
       "name": "Macquarie Technology Group Limited"
     },
     {
-      "code": "MFG",
-      "name": "Magellan Financial Group Ltd"
-    },
-    {
       "code": "MGH",
       "name": "MAAS Group Holdings Ltd."
     },
@@ -773,10 +777,6 @@
     {
       "code": "OBM",
       "name": "Ora Banda Mining Ltd."
-    },
-    {
-      "code": "OML",
-      "name": "oOh media Ltd"
     },
     {
       "code": "ORA",
@@ -917,10 +917,6 @@
     {
       "code": "RSG",
       "name": "Resolute Mining Limited"
-    },
-    {
-      "code": "RWC",
-      "name": "Reliance Worldwide Corp. Ltd."
     },
     {
       "code": "S32",
@@ -1105,10 +1101,6 @@
     {
       "code": "UNI",
       "name": "Universal Store Holdings Ltd."
-    },
-    {
-      "code": "VAU",
-      "name": "Vault Minerals Limited"
     },
     {
       "code": "VCX",
